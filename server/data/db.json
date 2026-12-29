@@ -1,0 +1,292 @@
+{
+  "users": [
+    {
+      "id": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+      "name": "yoma",
+      "username": "yoma",
+      "passwordHash": "2b6bfed742e5fc1bb3b083927da4f0ec:8e229bd55ade75f764b3287ceb69004635cd22f03aeebd7aaa6778874b1127ef1aab691c248cce39580ac8341fbb89711939459d795c1c8eb0aff0dff840f6e8"
+    },
+    {
+      "id": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "name": "dola",
+      "username": "dola",
+      "passwordHash": "737144d8ae8ad06df648c7fc2744d441:5986e22b2780066b6a2fe2df43eb08e963a8cfbc6dad94792a2a12dafb657d9a4662ea4127ad095b5905eac91fd0c136dd36c83c0042c57651aab369adb7a524"
+    },
+    {
+      "id": "7ff7fa83-825c-4ba1-be00-44757728bf7d",
+      "name": "IkBenMooi",
+      "username": "burger",
+      "passwordHash": "b8a01228698cca88f0fcfdf44bcd229d:26917f77332a5a17ceb92470fdc85b688e2e0d96615ea782daa50d659692026a32be8a1818207c835cc201c2659a3a957d4bdbc658ab7857a01d1a064349a6c9"
+    },
+    {
+      "id": "7fc8765d-38bc-4948-9cff-4c710095e66e",
+      "name": "yey",
+      "username": "doma",
+      "passwordHash": "c95a2be8aaf42d5c058be6e2e3966a43:25a2b6cd3b11bdd403dc2791f726472e9e4c06c08c2de023672e3637937450b276351aa31a808a3e3807a39e44f3b232dd180216a48d07d7c4ea81eb503c5e1d"
+    }
+  ],
+  "tokens": {
+    "5f1c1f2a-c1f6-4385-930a-9d4803d76a4a": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+    "c644b513-5c3f-4939-b5a2-4c8c7ad26a01": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+    "2070bf1c-db5a-4fbc-8f03-4eedf85acaef": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+    "e0f6fd84-3cb4-4de3-88d5-1bd1c87e16d9": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+    "ab45247b-8d02-4caa-943f-353097f89ef2": "7ff7fa83-825c-4ba1-be00-44757728bf7d",
+    "23be66f1-9386-46dc-b64c-19d9e3433697": "7ff7fa83-825c-4ba1-be00-44757728bf7d",
+    "bf43b5c2-58e8-4726-9bcf-9736d36c6ad2": "7fc8765d-38bc-4948-9cff-4c710095e66e",
+    "bb9ad098-dd52-4b69-a16b-a564ee7bbebb": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+    "b01c237d-9cb2-425e-9237-881c96fb3c76": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+    "99acdf73-91e4-4c0a-9814-ab2d8e6ba1f6": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+    "2819b359-5875-4ab4-9df0-82d3bc1bd2c4": "64685a60-a5e3-4d92-a212-3ca26db83a84"
+  },
+  "conversations": [
+    {
+      "id": "71100e35-d057-478a-afed-a61da9711beb",
+      "participants": [
+        "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+        "64685a60-a5e3-4d92-a212-3ca26db83a84"
+      ],
+      "lastOpened": {
+        "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c": "2026-12-28T19:15:25.888Z",
+        "64685a60-a5e3-4d92-a212-3ca26db83a84": "2026-12-28T20:26:02.220Z"
+      }
+    },
+    {
+      "id": "36205d4a-68f6-4a36-af64-63b8088a7b05",
+      "participants": [
+        "7ff7fa83-825c-4ba1-be00-44757728bf7d",
+        "64685a60-a5e3-4d92-a212-3ca26db83a84"
+      ],
+      "lastOpened": {
+        "7ff7fa83-825c-4ba1-be00-44757728bf7d": "2026-12-27T17:54:11.488Z",
+        "64685a60-a5e3-4d92-a212-3ca26db83a84": "2026-12-28T20:29:14.125Z"
+      }
+    },
+    {
+      "id": "54f805d5-7d21-49ad-95a2-c19084ae8bb6",
+      "participants": [
+        "7fc8765d-38bc-4948-9cff-4c710095e66e",
+        "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c"
+      ],
+      "lastOpened": {
+        "7fc8765d-38bc-4948-9cff-4c710095e66e": "2026-12-28T16:28:58.369Z",
+        "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c": "2026-12-28T19:15:20.053Z"
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "59efeb11-2976-4475-bda4-f768321adb8c",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "hallo",
+      "createdAt": "2026-12-12T13:21:26.576Z"
+    },
+    {
+      "id": "08db39ca-3152-473f-ac00-824bde18a22f",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "yhg",
+      "createdAt": "2026-12-12T13:26:10.444Z"
+    },
+    {
+      "id": "afcb825b-83b6-4540-9b9d-c262b3267ec5",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "hh",
+      "createdAt": "2026-12-12T13:26:13.591Z"
+    },
+    {
+      "id": "03563ac7-f5a2-48c7-81e8-3e2933d30635",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "igf",
+      "createdAt": "2026-12-12T13:26:15.966Z"
+    },
+    {
+      "id": "3678f90d-f2ae-4943-b045-f1e961f8494a",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "jsjdhd",
+      "createdAt": "2026-12-12T13:26:28.639Z"
+    },
+    {
+      "id": "4dab144b-d9dd-4ab9-a0ba-35a48723067c",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "ufufug",
+      "createdAt": "2026-12-12T13:26:30.820Z"
+    },
+    {
+      "id": "a793a765-b654-4189-b0b4-37161b72f612",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "uffffu",
+      "createdAt": "2026-12-12T13:26:32.460Z"
+    },
+    {
+      "id": "fc60e2cc-e8dc-44e8-bbb3-16c5e2e0c0f7",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "fjrnbeeh",
+      "createdAt": "2026-12-12T13:26:35.488Z"
+    },
+    {
+      "id": "e8564f22-349d-4c73-add3-a429dd1b28bb",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "hh",
+      "createdAt": "2026-12-12T13:31:52.571Z"
+    },
+    {
+      "id": "bba531b8-050c-40cc-9833-4fac3965894f",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "jh",
+      "createdAt": "2026-12-12T13:36:11.867Z"
+    },
+    {
+      "id": "533e038e-bab1-4905-8027-e8387b904838",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "ygf",
+      "createdAt": "2026-12-12T13:36:14.418Z"
+    },
+    {
+      "id": "2e6dcbff-683d-4305-b888-179654120f69",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "jfjff",
+      "createdAt": "2026-12-12T13:36:27.237Z"
+    },
+    {
+      "id": "81416b90-0bbd-4947-9644-c85dd40575db",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "grr",
+      "createdAt": "2026-12-12T13:37:02.650Z"
+    },
+    {
+      "id": "9de36082-4760-442b-a531-ca11623951fe",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "ggy",
+      "createdAt": "2026-12-12T13:37:28.031Z"
+    },
+    {
+      "id": "776a3028-be5e-491a-a035-5239c6df2026",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "hh",
+      "createdAt": "2026-12-12T13:41:17.692Z"
+    },
+    {
+      "id": "9cab45d3-6420-4b3b-a196-fa22703dc563",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "yallo",
+      "createdAt": "2026-12-13T14:07:56.022Z"
+    },
+    {
+      "id": "4eed2654-e34c-420d-bd0f-53bcf9b13dc5",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "idud",
+      "createdAt": "2026-12-13T14:07:58.205Z"
+    },
+    {
+      "id": "6ab84aef-7e38-4ed6-8233-fc7613320d41",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "uuf",
+      "createdAt": "2026-12-13T14:07:59.439Z"
+    },
+    {
+      "id": "d9920cb9-2d61-4c63-896c-383bdcc2ab37",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "rhrh",
+      "createdAt": "2026-12-13T14:08:18.063Z"
+    },
+    {
+      "id": "cd4451c6-5034-4485-af9a-fdd31358193d",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "text",
+      "text": "hgf",
+      "createdAt": "2026-12-13T14:08:20.316Z"
+    },
+    {
+      "id": "d73e083a-c782-4172-a810-add955018d49",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+      "kind": "text",
+      "text": "heyo",
+      "createdAt": "2026-12-13T14:08:48.066Z"
+    },
+    {
+      "id": "cf19faa1-720d-483d-a756-cd9c0bc611cc",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+      "kind": "text",
+      "text": "je stinkt",
+      "createdAt": "2026-12-13T14:08:51.244Z"
+    },
+    {
+      "id": "74b10562-9658-4951-8d54-fc829fc82514",
+      "conversationId": "36205d4a-68f6-4a36-af64-63b8088a7b05",
+      "senderId": "7ff7fa83-825c-4ba1-be00-44757728bf7d",
+      "kind": "text",
+      "text": "jij srinkt",
+      "createdAt": "2026-12-27T17:52:45.401Z"
+    },
+    {
+      "id": "8a452c68-0847-4ca3-b094-a29a4bf8b961",
+      "conversationId": "54f805d5-7d21-49ad-95a2-c19084ae8bb6",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "file",
+      "fileUrl": "/uploads/1798485263055-712a417f.jpg",
+      "fileName": "Screenshot_20261228_164943_host_exp_exponent_ExperienceActivity.jpg",
+      "fileSize": "277 kB",
+      "createdAt": "2026-12-28T19:14:23.116Z"
+    },
+    {
+      "id": "89388a39-c42c-44a2-b6f9-4c1511c3ca53",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "6cdd330b-e109-4eb8-8b57-9f8fe7f7dd3c",
+      "kind": "file",
+      "fileUrl": "/uploads/1798485325264-78cd4699.jpg",
+      "fileName": "Screenshot_20261228_164943_host_exp_exponent_ExperienceActivity.jpg",
+      "fileSize": "277 kB",
+      "createdAt": "2026-12-28T19:15:25.284Z"
+    },
+    {
+      "id": "81fd679f-4c38-49c3-ac3e-cc977a3fa0d9",
+      "conversationId": "71100e35-d057-478a-afed-a61da9711beb",
+      "senderId": "64685a60-a5e3-4d92-a212-3ca26db83a84",
+      "kind": "file",
+      "fileUrl": "/uploads/1798485351893-1ad4723d.jpg",
+      "fileName": "Screenshot_20261226_152607_app_morphe_android_youtube_MainActivity.jpg",
+      "fileSize": "343 kB",
+      "createdAt": "2026-12-28T19:15:52.004Z"
+    }
+  ]
+}
